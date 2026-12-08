@@ -49,7 +49,7 @@ Minimum and recommended system requirements will be announced once sufficient te
 
 Follow the latest development updates, progress, technology information and release announcements:
 
-https://relation-prophet-divide-beauty.trycloudflare.com
+https://monky-unbound-jadat4.freebuff.site
 
 ## Availability
 
